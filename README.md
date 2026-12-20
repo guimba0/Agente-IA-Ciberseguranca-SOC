@@ -104,17 +104,6 @@ Não compartilhe senhas, tokens ou dados confidenciais durante a conversa. Os ex
 
 ---
 
-| Recurso | Orientação |
-|---|---|
-| `verificar_login()` | Consulta vulnerável usada apenas para demonstração |
-| `verificar_login_seguro()` | Versão corrigida com placeholders |
-| `usuarios.db` | Banco local criado pela aplicação |
-| Credencial de teste | `aluno` / `dio123` |
-
-**Não use `app.py` como sistema de login real.** Em aplicações reais, use consultas parametrizadas e armazenamentos seguros de senha, como Argon2id ou bcrypt.
-
----
-
 ## Boas práticas de segurança
 
 | Prática | Por quê |
