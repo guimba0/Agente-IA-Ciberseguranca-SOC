@@ -10,8 +10,6 @@ Este projeto personaliza um agente de IA para atuar como mentor de tecnologia e 
 2. **Preparar-se para uma oportunidade inicial em SOC**, praticando leitura de logs, triagem de alertas e documentação de incidentes.
 3. **Avançar para pentest ético** somente depois da consolidação da base, em laboratórios educacionais ou ambientes autorizados.
 
-A personalização usa o currículo declarado pelo estudante como ponto de partida. Por isso, redes, segurança, Cisco, Fortinet, Splunk, Windows, Linux e fundamentos de segurança web são considerados conhecimentos estudados, não experiência profissional comprovada.
-
 ## Estrutura do repositório
 
 ```text
@@ -53,13 +51,7 @@ O agente foi orientado a:
 - diferenciar conhecimento estudado, prática de laboratório e experiência profissional;
 - manter testes de segurança em ambientes próprios ou autorizados;
 - não solicitar ou repetir senhas, tokens, dados pessoais ou logs confidenciais.
-
-### Por que esta ordem é importante
-
-Uma vaga inicial em SOC exige mais do que conhecer ferramentas isoladas. Os fundamentos de redes, sistemas operacionais, autenticação, logs e SIEM ajudam o estudante a entender o que aconteceu antes de executar ações técnicas.
-
-Pentest é tratado como evolução posterior porque exige boa capacidade de análise, controle de escopo e prática responsável. Os conteúdos de HTTP, autenticação, controle de acesso e validação de entrada podem ser estudados em PortSwigger, DVWA ou outros laboratórios explicitamente destinados ao aprendizado.
-
+  
 ---
 
 ## Parte 2 — Arquivos principais
@@ -94,51 +86,9 @@ Pentest é tratado como evolução posterior porque exige boa capacidade de aná
 
 ---
 
-## Parte 3 — Trajetória SOC → Pentest
-
-### 1. Consolidar fundamentos
-
-- Redes: TCP/IP, DNS, HTTP/HTTPS e diagnóstico básico;
-- Sistemas: fundamentos de Windows e Linux;
-- Segurança: autenticação, autorização, permissões e princípios de controle;
-- Dados e automação: Python básico para organizar evidências e tarefas simples;
-- Ferramentas em estudo: Nmap e Wireshark.
-
-### 2. Preparar-se para o SOC
-
-- Ler eventos e logs com atenção à linha do tempo;
-- Diferenciar evidência, hipótese e conclusão;
-- Investigar autenticações, processos, conexões e arquivos de forma responsável;
-- Correlacionar dados em um SIEM, como o Splunk;
-- Documentar impacto provável, nível de confiança e próximos passos;
-- Reconhecer possíveis falsos positivos antes de escalar um alerta.
-
-### 3. Criar evidências de aprendizado
-
-Exemplos seguros de prática:
-
-- análise de logs sintéticos;
-- relatório de triagem de alertas;
-- regra simples de detecção e seus possíveis falsos positivos;
-- laboratório de segurança web em aplicação de treino;
-- documentação de Nmap e Wireshark usando dados próprios;
-- relatório de correção para uma vulnerabilidade estudada em ambiente autorizado.
-
-### 4. Avançar para pentest
-
-Depois de consolidar redes, sistemas, HTTP e análise de riscos, aprofunde:
-
-- segurança de autenticação e controle de acesso;
-- SQL injection em bancos e aplicações de laboratório;
-- XSS em laboratórios educacionais;
-- uso de Burp Suite dentro de um escopo autorizado;
-- documentação de evidências, impacto e correção.
-
----
-
 ## Como executar
 
-O DIO Agent não é um servidor independente e não utiliza `python app.py` para conversar. Ele funciona dentro de um harness compatível com instruções de projeto.
+Ele funciona dentro de um harness compatível com instruções de projeto.
 
 1. Abra a pasta raiz do projeto em um harness de sua preferência.
 2. Confirme que o harness carregou o arquivo `AGENTS.md`.
