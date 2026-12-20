@@ -104,14 +104,6 @@ Não compartilhe senhas, tokens ou dados confidenciais durante a conversa. Os ex
 
 ---
 
-## Demonstração local de SQL injection
-
-O arquivo `app.py` é uma demonstração separada de login SQLite criada para fins educacionais. Ele contém uma consulta vulnerável de propósito e uma versão corrigida com parâmetros.
-
-```bash
-python app.py
-```
-
 | Recurso | Orientação |
 |---|---|
 | `verificar_login()` | Consulta vulnerável usada apenas para demonstração |
